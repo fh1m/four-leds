@@ -1,4 +1,4 @@
-certifi==2024.2.2
+certifi==2026.10.18
 charset-normalizer==3.3.2
 clip @ git+https://github.com/ultralytics/CLIP.git@e17416a36b45d040758327936a1ea150c13fe3d1
 contourpy==1.2.0
