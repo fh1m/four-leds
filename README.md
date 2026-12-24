@@ -117,3 +117,8 @@ README. `torch.hub` fetches YOLOv5 on first run. The precedence bug is left
 in place there on purpose: `main.py` sends `leftdown` instead of `left,down`.
 It works anyway, because the Arduino only checks whether each word appears.
 Two bugs cancelling out is still two bugs.
+
+
+## Licence
+
+[MIT](LICENSE). Use it, change it, and keep my name on it.
