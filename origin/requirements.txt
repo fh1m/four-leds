@@ -3,7 +3,7 @@ charset-normalizer==3.3.2
 clip @ git+https://github.com/ultralytics/CLIP.git@e17416a36b45d040758327936a1ea150c13fe3d1
 contourpy==1.2.0
 cycler==0.12.1
-filelock==3.13.3
+filelock==4.3.0
 fonttools==4.50.0
 fsspec==2024.3.1
 ftfy==6.2.0
